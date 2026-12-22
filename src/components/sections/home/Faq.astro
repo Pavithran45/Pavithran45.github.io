@@ -1,0 +1,46 @@
+---
+// components
+import Container from "../../elements/Container.astro";
+import ContainerBottom from "../../elements/ContainerBottom.astro";
+import Heading from "../../elements/Heading.astro";
+import Dropdown from "../../elements/Dropdown.astro";
+
+// content
+const faq = [
+    { 
+        title: "What roles am I looking for?",
+        text: "I'm looking for data-focused roles—such as Data Analyst, Data Science Intern, ML/Computer Vision Engineer, or Sports Performance Analyst—where I can bring a hands-on, build-first approach."
+    },
+    { 
+        title: "What is my core technical stack?",
+        text: "Python, SQL & DBMS, Machine Learning & Deep Learning, Computer Vision, Power BI, Tableau, Excel, and frontend web tools like Next.js, React, and Tailwind CSS."
+    },
+    { 
+        title: "What real-world experience do I have?",
+        text: "I interned as a Performance Analyst at Rebels Football Club (working with LongoMatch and coaching staff) and built a simulated educational trading terminal for a NISM & Govt Exams learning platform."
+    },
+    { 
+        title: "Where am I based & can I work remotely?",
+        text: "I'm based in Coimbatore, Tamil Nadu, pursuing my Integrated MSc in Data Science at Amrita Vishwa Vidyapeetham, and I'm open to both on-site and remote opportunities."
+    },
+    { 
+        title: "How can we connect?",
+        text: "You can reach me directly at pthran08@gmail.com, +91 7708053985, or connect with me on LinkedIn."
+    },
+]
+---
+
+<Container variant={'md'}>
+    <Heading tagName="h2" tagSize="h2" class="text-center">FAQ</Heading>
+    <div class="flex flex-col gap-4">
+        <Container class="flex flex-col gap-4 p-6 border-3 border-base-900">
+            {
+                faq.map((q, index) => (
+                    <Dropdown title=`${index + 1}. ${q.title}`  text={q.text} />
+                ))
+            }
+        </Container>
+        <ContainerBottom />        
+    </div>
+    
+</Container>

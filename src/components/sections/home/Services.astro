@@ -1,0 +1,42 @@
+---
+// components
+import Container from "../../elements/Container.astro";
+import Heading from "../../elements/Heading.astro";
+import Dropdown from "../../elements/Dropdown.astro";
+import ContainerBottom from "../../elements/ContainerBottom.astro";
+
+// content
+const services = [
+    { 
+        title: "Data Analysis & BI",
+        text: "Comfortable with Python, SQL & DBMS, Excel, Power BI, and Tableau to clean raw datasets and turn them into clear, decision-ready dashboards."
+    },
+    { 
+        title: "Machine Learning & Computer Vision",
+        text: "Hands-on experience building ML, Deep Learning, and Computer Vision pipelines—from automated football video analytics to cybersecurity work."
+    },
+    { 
+        title: "Sports Performance Analytics",
+        text: "Worked directly with head coaches and staff using LongoMatch to tag match footage, build video compilations, and deliver actionable match reports."
+    },
+    { 
+        title: "Full-Stack Web & UI/UX",
+        text: "Designing and building interactive web interfaces with Next.js, React, and Tailwind CSS—combining clean UI/UX with practical functionality."
+    },
+]
+---
+
+<Container variant={'md'}>
+    <Heading tagName="h2" tagSize="h2" class="text-center">What I Do</Heading>
+    <div class="flex flex-col gap-4">
+        <Container class="flex flex-col gap-4 p-6 border-3 border-base-900">
+            {
+                services.map((service, index) => (
+                    <Dropdown title=`${index + 1}. ${service.title}` text={service.text} />  
+                ))
+            }       
+        </Container>
+        <ContainerBottom />    
+    </div>
+
+</Container>

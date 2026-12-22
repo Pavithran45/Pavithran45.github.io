@@ -1,0 +1,38 @@
+---
+// components
+import Container from "../../elements/Container.astro";
+import Heading from "../../elements/Heading.astro";
+import ResumeDropdown from "../../elements/ResumeDropdown.astro";
+import ContainerBottom from "../../elements/ContainerBottom.astro";
+
+// content
+const education = [
+    { 
+        title: "Integrated MSc in Data Science",
+        place: "Amrita Vishwa Vidyapeetham, Coimbatore, Tamil Nadu",
+        period: "2023 - Present",
+        text: "Coursework and hands-on projects across Python, SQL & DBMS, Machine Learning & Deep Learning, Computer Vision, Power BI, Tableau, and Data Analysis."
+    },
+    { 
+        title: "Higher Secondary Education",
+        place: "Jaycee Higher Secondary School, Coimbatore, Tamil Nadu",
+        period: "June 2023",
+        text: "Completed higher secondary schooling in Coimbatore, Tamil Nadu."
+    }
+]
+---
+
+<Container variant={'md'}>
+    <Heading tagName="h2" tagSize="h2" class="text-center">Education</Heading>
+    <div class="flex flex-col gap-4">
+        <Container class="flex flex-col gap-4 p-6 border-3 border-base-900">
+            {
+                education.map((i) => (
+                    <ResumeDropdown title={i.title} place={i.place} period={i.period} text={i.text} />
+                ))
+            }
+        </Container>
+        <ContainerBottom /> 
+    </div>
+    
+</Container>

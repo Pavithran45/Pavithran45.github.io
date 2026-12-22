@@ -1,0 +1,38 @@
+---
+// components
+import Container from "../../elements/Container.astro";
+import Heading from "../../elements/Heading.astro";
+import ResumeDropdown from "../../elements/ResumeDropdown.astro";
+import ContainerBottom from "../../elements/ContainerBottom.astro";
+
+// content
+const experience = [
+    { 
+        title: "Performance Analyst Intern",
+        place: "Rebels Football Club",
+        period: "April - May 2026",
+        text: "Worked alongside the head coach and coaching staff to analyze team performance through match footage and data using LongoMatch. Tagged and coded footage into match reports, video compilations, and coaching presentations, attending training sessions regularly to connect on-pitch play with actionable insight."
+    },
+    { 
+        title: "Frontend & Trading-Terminal Developer",
+        place: "NISM & Govt Exams Learning Platform (Team Project)",
+        period: "2026 - Present",
+        text: "Contributed to a team-built learning platform offering study material, mock tests, exam details, and internship listings. Designed and developed the simulated educational trading-terminal and its UI using Next.js, React, and Tailwind CSS so learners can get hands-on experience."
+    },
+]
+---
+
+<Container variant={'md'}>
+    <Heading tagName="h2" tagSize="h2" class="text-center">Experience</Heading>
+    <div class="flex flex-col gap-4">  
+        <Container class="flex flex-col gap-4 p-6 border-3 border-base-900">
+            {
+                experience.map((i) => (
+                    <ResumeDropdown title={i.title} place={i.place} period={i.period} text={i.text} />
+                ))
+            }
+        </Container>
+        <ContainerBottom />
+    </div>
+
+</Container>

@@ -1,0 +1,26 @@
+---
+// components
+import Heading from "../../elements/Heading.astro";
+import Text from "../../elements/Text.astro";
+import Container from "../../elements/Container.astro";
+import Link from "../../elements/Link.astro";
+import ImageContainer from "../../elements/ImageContainer.astro";
+
+// assets
+import profilePlaceholder from "../../../assets/images/profile-placeholder.jpg";
+---
+
+<Container variant={'xl'}>
+    <Heading tagName="h2" tagSize="h2" class="text-center">About</Heading>
+    <div class="flex lg:flex-row lg:gap-16 gap-10 flex-col">
+        <div class="flex flex-col items-start gap-6 lg:pt-6 text-base-900 lg:flex-1">
+            <Text variant={'xl'}>Fourth-year Integrated MSc Data Science student at Amrita Vishwa Vidyapeetham, Coimbatore, turning coursework into working projects.</Text>
+            <Text variant={'sm'}>From building an automated football video analytics pipeline to hands-on ML, cybersecurity, and Next.js web development, I'm quick to pick up new tools when a project demands it.</Text>
+            <Text variant={'sm'}>Having worked directly with coaching staff at Rebels Football Club and technical teams alike, I focus on translating raw data into decisions people actually use. Outside of data and code, I'm into movies and sports.</Text>
+            <Link variant={'button'} href="/about">More about me</Link>
+        </div>
+        <div class="w-full lg:h-[500px] h-auto lg:flex-1">
+            <ImageContainer src={profilePlaceholder} alt="Pavithran A placeholder graphic" />
+        </div>
+    </div>
+</Container>
