@@ -7,7 +7,7 @@ import ImageContainer from "../../elements/ImageContainer.astro"
 import Link from "../../elements/Link.astro"
 
 // assets
-import profilePlaceholder from "../../../assets/images/profile-placeholder.jpg";
+import profilePhoto from "../../../assets/images/profile.jpg";
 ---
 
 <Container variant={"xl"} class="flex flex-col gap-8 min-h-screen">
@@ -18,7 +18,7 @@ import profilePlaceholder from "../../../assets/images/profile-placeholder.jpg";
             <Heading tagName="h1" tagSize="h1">Pavithran A</Heading>
         </Container>
         <Container class="h-full md:h-[500px] flex-1">
-            <ImageContainer src={profilePlaceholder} alt="Pavithran A placeholder graphic" />
+            <ImageContainer src={profilePhoto} alt="Pavithran A" />
         </Container>
     </Container>
 </Container>
